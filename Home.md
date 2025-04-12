@@ -1,1 +1,1 @@
-Welcome to the zeiterfassung wiki!
+Welcome to the wiki!
