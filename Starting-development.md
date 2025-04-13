@@ -26,6 +26,7 @@ npm run dev
 Other commands are in frontend/package.json under "scripts". Press the "▷Debug" text and select what to execute.<br><br><br>
 
 # Backend
+You need to have Java 21 installed
 ```sh
 ./gradlew bootRun
 ```
